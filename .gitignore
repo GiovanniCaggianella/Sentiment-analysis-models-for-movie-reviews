@@ -1,0 +1,16 @@
+.venv/
+.test_packages/
+__pycache__/
+*.pyc
+
+# The dataset can be downloaded from the Stanford link in the README.
+aclImdb_v1/
+data/processed/
+
+# Training creates this file again.
+models/
+
+# Course material should not be published in the project repository.
+task.txt
+guidelinespaper.txt
+regole.txt
