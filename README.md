@@ -28,7 +28,7 @@ project. Before training, this folder must exist:
 aclImdb_v1/aclImdb/train/pos/
 ```
 
-The current university workspace already contains the extracted dataset.
+The dataset is not included in this repository. Download it from the Stanford website and extract it as described above.
 
 ## Setup
 
